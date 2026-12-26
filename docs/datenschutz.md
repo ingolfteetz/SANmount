@@ -4,7 +4,7 @@ title: Datenschutzerklärung für NetBlock
 
 # Datenschutzerklärung für NetBlock
 
-[English version](privacy.md) · Stand: 25. Dezember 2026
+[English version](privacy.md) · Stand: 26. Dezember 2026
 
 **Kurz gesagt:** NetBlock sammelt keine Daten über dich. Es gibt kein Konto, keine Werbung, keine Nutzungsauswertung und kein Tracking. NetBlock verbindet sich nur mit den Speicherservern, die du selbst einträgst.
 
@@ -12,10 +12,10 @@ title: Datenschutzerklärung für NetBlock
 
 | Was | Wo |
 |---|---|
-| Deine Liste der Volumes: Name, Typ, Serveradresse, Port, Name des Volumes, Benutzernamen für die Anmeldung, Optionen | `~/Library/Application Support/NetBlock/volumes.json` |
+| Deine Liste der Volumes: Name, Typ, Serveradresse, Port, Name des Volumes, Benutzernamen für die Anmeldung, Optionen | `~/Library/Containers/com.nvme-macos.NVMeoFInstaller/Data/Library/Application Support/NetBlock/volumes.json` |
 | Geheimnisse für die Anmeldung (CHAP) | Im Schlüsselbund von macOS, nie in der Einstellungsdatei |
 | Die iSCSI- und NVMe-Namen dieses Macs und die Version des installierten Treibers | In den Einstellungen von NetBlock auf diesem Mac |
-| Übungslaufwerke, falls du eines anlegst, samt den Dateien darauf | `~/Library/Application Support/NetBlock/Practice` |
+| Übungslaufwerke, falls du eines anlegst, samt den Dateien darauf | `~/Library/Containers/com.nvme-macos.NVMeoFInstaller/Data/Library/Application Support/NetBlock/Practice` |
 
 Nichts davon wird an den Entwickler gesendet.
 
@@ -55,7 +55,7 @@ Diese Seite liegt bei GitHub. GitHub verarbeitet Daten über Besuche nach den ei
 ## Daten löschen
 
 - **Ein Volume in NetBlock entfernen:** löscht seine Einstellungen und Geheimnisse, bei einem Übungslaufwerk auch dessen Dateien. Daten auf einem Server bleiben unberührt.
-- **Alles entfernen:** in NetBlock alle Volumes entfernen, in den Einstellungen den Treiber entfernen, NetBlock beenden, dann die App und den Ordner `~/Library/Application Support/NetBlock` löschen.
+- **Alles entfernen:** in NetBlock alle Volumes entfernen, in den Einstellungen den Treiber entfernen, NetBlock beenden, dann die App und den Ordner `~/Library/Containers/com.nvme-macos.NVMeoFInstaller` löschen.
 
 ## Änderungen und Fragen
 

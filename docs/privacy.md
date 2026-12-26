@@ -4,7 +4,7 @@ title: NetBlock Privacy Policy
 
 # NetBlock Privacy Policy
 
-[Deutsche Fassung](datenschutz.md) · Last updated: 25 December 2026
+[Deutsche Fassung](datenschutz.md) · Last updated: 26 December 2026
 
 **In short:** NetBlock collects no data about you. It has no account, no advertising, no analytics and no tracking. It connects only to the storage servers you enter yourself.
 
@@ -12,10 +12,10 @@ title: NetBlock Privacy Policy
 
 | What | Where |
 |---|---|
-| Your list of volumes: name, type, server address, port, volume name, user names for sign-in, options | `~/Library/Application Support/NetBlock/volumes.json` |
+| Your list of volumes: name, type, server address, port, volume name, user names for sign-in, options | `~/Library/Containers/com.nvme-macos.NVMeoFInstaller/Data/Library/Application Support/NetBlock/volumes.json` |
 | Sign-in secrets (CHAP) | Your macOS keychain, never in the settings file |
 | This Mac's iSCSI and NVMe names, and the version of the installed driver | NetBlock's preferences on this Mac |
-| Practice volumes, if you add one, including the files you put on them | `~/Library/Application Support/NetBlock/Practice` |
+| Practice volumes, if you add one, including the files you put on them | `~/Library/Containers/com.nvme-macos.NVMeoFInstaller/Data/Library/Application Support/NetBlock/Practice` |
 
 None of this is sent to the developer.
 
@@ -55,7 +55,7 @@ This page is hosted by GitHub, which processes data about visits under the [GitH
 ## Deleting your data
 
 - **Remove a volume** in NetBlock: deletes its settings and its secrets. For a practice volume it also deletes the volume's files. Data on a server is not touched.
-- **Remove everything:** remove all volumes in NetBlock, choose **Remove Driver** in the settings, quit NetBlock, then delete the app and the folder `~/Library/Application Support/NetBlock`.
+- **Remove everything:** remove all volumes in NetBlock, choose **Remove Driver** in the settings, quit NetBlock, then delete the app and the folder `~/Library/Containers/com.nvme-macos.NVMeoFInstaller`.
 
 ## Changes and questions
 
