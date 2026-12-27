@@ -4,7 +4,7 @@ SANmount connects iSCSI and NVMe over TCP volumes to your Mac and shows them as 
 
 [![Watch the video: setting up and using SANmount](docs/video/poster.jpg)](https://github.com/ingolfteetz/SANmount/raw/main/docs/video/netblock.mp4)
 
-**[Watch the video](https://github.com/ingolfteetz/SANmount/raw/main/docs/video/netblock.mp4)** (3 minutes, no sound, 9 MB download): installing the driver, connecting to a volume, copying files, ejecting.
+**[Watch the video](https://github.com/ingolfteetz/SANmount/raw/main/docs/video/netblock.mp4)** (3 minutes, no sound, 15 MB download): installing the driver, connecting to a volume, copying files, ejecting.
 
 SANmount is in development. There is no download yet.
 
